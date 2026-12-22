@@ -1,0 +1,14 @@
+.gradle/
+build/
+build-verify-*/
+libs/
+run/
+*.zip
+*.log
+*.bak
+.idea/
+.vscode/
+*.iml
+gradle-low.py
+__pycache__/
+.env*

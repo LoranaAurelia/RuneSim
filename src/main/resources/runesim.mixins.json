@@ -1,0 +1,1 @@
+{"required":true,"package":"local.runes.mixin","client":["DeathMixin"],"injectors":{"defaultRequire":1}}
